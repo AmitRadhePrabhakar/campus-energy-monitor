@@ -1,15 +1,8 @@
-__pycache__/
 *.pyc
 .venv/
 .pytest_cache/
 output/
 .vscode/
-
-# Jupyter temporary files
-.ipynb_checkpoints/
-
-# Python cache
-__pycache__/
 
 # Jupyter temporary files
 .ipynb_checkpoints/
